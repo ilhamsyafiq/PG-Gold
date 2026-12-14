@@ -3,7 +3,7 @@
   "product": "GOLD GAP ACCOUNT 24K",
   "unit": "gram",
   "currency": "MYR",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "history": [
     {
       "date": "2026-09-20",
@@ -344,8 +344,12 @@
     {
       "date": "2026-12-13",
       "price": 542.0
+    },
+    {
+      "date": "2026-12-14",
+      "price": 542.0
     }
   ],
-  "source_updated": "13-Dec-2026",
+  "source_updated": "14-Dec-2026",
   "source_url": "https://publicgold.com.my/index.php?pgcode=PG01881462&route=dealer%2Fpage"
 }
